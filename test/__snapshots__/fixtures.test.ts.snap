@@ -132,6 +132,8 @@ Enter Identifier
 Enter Literal"
 `;
 
+exports[`fixtures > require-cache-retry > stdout 1`] = `"runtime: threw,recovered"`;
+
 exports[`fixtures > require-esm > stdout 1`] = `"Works!"`;
 
 exports[`fixtures > require-json > stdout 1`] = `"{ type: 'commonjs' }"`;
